@@ -2,7 +2,7 @@
 
 To quickly render a single test frame using the Cycles ray tracer you can run the following command
 ```
-docker run nytimes/blender:latest blender -b -o /tmp -E CYCLES -f 1
+docker run nytimes/blender:latest blender -b -o /tmp/ -E CYCLES -f 1
 ```
 In this example:
 - `-b` means run Blender in background mode (i.e headless with no GUI)
