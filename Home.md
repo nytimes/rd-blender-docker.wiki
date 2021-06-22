@@ -7,4 +7,4 @@ Welcome to the rd-blender-docker wiki :wave:
 - [Using addons inside containers](https://github.com/nytimes/rd-blender-docker/wiki/Using-addons-inside-containers)
 
 ### Community Guides
-- [Using with VSCode and Remote-Containers](https://github.com/nytimes/rd-blender-docker/wiki/Using-with-VSCode-and-Remote-Containers.md)
+- [Using with VSCode and Remote-Containers](https://github.com/nytimes/rd-blender-docker/wiki/Using-with-VSCode-and-Remote-Containers)
